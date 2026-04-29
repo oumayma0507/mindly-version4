@@ -1,0 +1,163 @@
+﻿export const ACTORS = [
+  {
+    id: 'etudiant',
+    icon: 'graduation-cap',
+    role: 'Étudiant·e',
+    tagline: "L'acteur principal",
+    desc: "Accède à un espace complet de bien-être mental : entretiens IA, journal de rêves, coaching et suivi personnalisé.",
+    color: '#b793e6',
+    light: '#b793e6',
+    border: '#b793e6',
+    grad: 'linear-gradient(135deg, #b793e6, #b793e6)',
+    count: '12 400+ utilisateurs',
+  },
+  {
+    id: 'coach',
+    icon: 'users',
+    role: 'Coach',
+    tagline: "L'accompagnateur",
+    desc: "Suit les étudiants en difficulté, répond à leurs messages et propose des séances d'accompagnement personnalisées.",
+    color: '#b793e6',
+    light: '#b793e6',
+    border: '#b793e6',
+    grad: 'linear-gradient(135deg, #b793e6, #b793e6)',
+    count: 'Humain ou IA',
+  },
+  {
+    id: 'psy',
+    icon: 'stethoscope',
+    role: 'Psychologue',
+    tagline: "L'expert clinique",
+    desc: 'Reçoit les étudiants en état critique, gère les rendez-vous et accède aux analyses de personnalité partagées.',
+    color: '#b793e6',
+    light: '#b793e6',
+    border: '#b793e6',
+    grad: 'linear-gradient(135deg, #b793e6, #e879f9)',
+    count: 'Certifiés',
+  },
+]
+
+export const STUDENT_FEATURES = [
+  {
+    id: 'bigfive',
+    icon: 'brain',
+    num: '01',
+    title: 'Entretien Big Five',
+    short: 'Analyse de personnalité complète',
+    grad: 'linear-gradient(135deg, #b793e6, #b793e6)',
+    color: '#b793e6',
+    light: '#b793e6',
+    border: '#b793e6',
+    steps: [
+      { icon: 'message-circle', label: 'Entretien IA adaptatif', desc: "Un dialogue intelligent guidé par l'IA, basé sur le modèle OCEAN (Big Five)." },
+      { icon: 'chart-column', label: 'Rapport de personnalité', desc: 'Analyse complète : Ouverture, Conscience, Extraversion, Agréabilité, Névrotisme.' },
+      { icon: 'file-text', label: 'Export PDF', desc: 'Télécharge ton analyse illustrée en PDF, à partager avec ton psy ou coach.' },
+    ],
+    badge: 'IA · PDF',
+    urgent: false,
+  },
+  {
+    id: 'dreams',
+    icon: 'moon-star',
+    num: '02',
+    title: 'Journal de rêves',
+    short: 'Comprends ton inconscient',
+    grad: 'linear-gradient(135deg, #b793e6, #e879f9)',
+    color: '#b793e6',
+    light: '#b793e6',
+    border: '#b793e6',
+    steps: [
+      { icon: 'pen-line', label: 'Écris ton rêve', desc: 'Note ton rêve au réveil dans un journal privé et sécurisé.' },
+      { icon: 'search', label: 'Analyse symbolique', desc: "L'IA décode les symboles, émotions et patterns récurrents de tes rêves." },
+      { icon: 'film', label: 'Vidéo illustrée', desc: "Une courte vidéo générée par IA pour visualiser l'univers de ton rêve." },
+    ],
+    badge: 'IA · Vidéo',
+    urgent: false,
+  },
+  {
+    id: 'coach',
+    icon: 'message-square-heart',
+    num: '03',
+    title: 'Chat avec un coach',
+    short: 'Humain ou IA, toujours là',
+    grad: 'linear-gradient(135deg, #b793e6, #b793e6)',
+    color: '#b793e6',
+    light: '#b793e6',
+    border: '#b793e6',
+    steps: [
+      { icon: 'bot', label: 'Smart Coach IA', desc: "Disponible 24h/24, s'adapte à ton état émotionnel en temps réel." },
+      { icon: 'briefcase-business', label: 'Coach humain certifié', desc: 'Prends rendez-vous avec un coach pour un suivi en profondeur.' },
+      { icon: 'shield-check', label: '100% confidentiel', desc: "Tous tes échanges sont chiffrés. Rien n'est partagé sans ton accord." },
+    ],
+    badge: 'Humain · IA',
+    urgent: false,
+  },
+  {
+    id: 'psy',
+    icon: 'stethoscope',
+    num: '04',
+    title: 'RDV Psychologue',
+    short: "Quand c'est urgent, on agit",
+    grad: 'linear-gradient(135deg, #b793e6, #b793e6)',
+    color: '#b793e6',
+    light: '#b793e6',
+    border: '#b793e6',
+    steps: [
+      { icon: 'triangle-alert', label: 'Détection de crise', desc: "Mindly détecte les signaux critiques et te propose une aide immédiate." },
+      { icon: 'calendar', label: 'Prise de RDV', desc: 'Réserve un créneau chez un psychologue partenaire de ton université.' },
+    ],
+    badge: 'Prioritaire',
+    urgent: true,
+  },
+]
+
+export const ACTOR_TASKS: Record<string, string[]> = {
+  etudiant: [
+    "Passer l'entretien Big Five",
+    'Télécharger son analyse PDF',
+    'Écrire et analyser ses rêves',
+    'Voir la vidéo de son rêve',
+    'Chatter avec un coach IA ou humain',
+    'Prendre RDV chez un psychologue',
+    'Suivre son évolution hebdomadaire',
+    'Accéder à son journal personnel',
+  ],
+  coach: [
+    'Consulter les profils étudiants',
+    'Répondre aux messages en attente',
+    'Planifier des séances de suivi',
+    'Recevoir des alertes de détresse',
+    'Écrire une note',
+  ],
+  psy: [
+    'Recevoir les demandes de rendez-vous',
+    'Gérer son calendrier en acceptant ou refusant un rendez-vous',
+  ],
+}
+
+export const FAQ = [
+  {
+    q: 'Est-ce que Mindly est vraiment gratuit pour les étudiants ?',
+    a: "Oui, Mindly est entièrement gratuit pour les étudiants inscrits dans une université partenaire. L'accès est financé par l'établissement dans le cadre de sa politique de bien-être étudiant.",
+  },
+  {
+    q: 'Mon analyse Big Five est-elle confidentielle ?',
+    a: "Absolument. Votre analyse est strictement privée par défaut. Vous pouvez choisir de la partager avec votre coach ou votre psychologue, mais aucun tiers n'y accède sans votre accord explicite.",
+  },
+  {
+    q: 'Comment fonctionne la détection de crise ?',
+    a: 'Mindly analyse en continu les signaux émotionnels dans vos échanges et journaux. Si un état critique est détecté, une notification vous propose immédiatement une aide humaine et la prise de RDV chez un psy.',
+  },
+  {
+    q: 'La vidéo de mon rêve est-elle générée par IA ?',
+    a: "Oui, à partir de votre description, notre IA génère une courte vidéo illustrative (30 à 60 secondes) qui visualise les éléments symboliques de votre rêve. Elle reste dans votre journal privé.",
+  },
+  {
+    q: 'Puis-je choisir entre un coach IA et un coach humain ?',
+    a: 'Oui, vous pouvez basculer à tout moment entre le Smart Coach IA (disponible 24h/24) et un coach humain certifié. Les deux partagent le même historique pour assurer la continuité.',
+  },
+  {
+    q: "Combien de temps dure l'entretien Big Five ?",
+    a: "L'entretien adaptatif dure entre 8 et 15 minutes. L'IA ajuste les questions en temps réel pour affiner l'analyse. Le rapport PDF est disponible immédiatement après.",
+  },
+]
